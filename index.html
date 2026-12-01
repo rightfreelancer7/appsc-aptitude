@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="APPSC aptitude study notes: concepts, Telugu explanations, worked examples, mental maths and practice."><title>APPSC Aptitude · Study Companion</title><style>
 :root{--bg:#f5f4ee;--paper:#fffefa;--ink:#20372f;--muted:#65756a;--accent:#216b52;--line:#dce1d7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 system-ui,sans-serif}a{color:var(--accent)}button,input{font:inherit}aside{position:fixed;inset:0 auto 0 0;width:290px;background:#183b30;color:#f5f7eb;padding:30px 22px;overflow:auto}aside h2{font-size:22px;line-height:1.3;margin:5px 0}aside small{color:#bdd3c3}aside input{width:100%;margin:24px 0 14px;background:#294b3f;color:white;border:1px solid #567265;border-radius:7px;padding:9px}aside input::placeholder{color:#c2d1c7}nav a{display:block;text-decoration:none;color:#d8e5d9;padding:9px 12px;margin:3px 0;border-radius:6px;font-size:14px}nav a.active,nav a:hover{background:#dbe8b4;color:#183b30}main{margin-left:290px;max-width:1300px;padding:40px 65px 80px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:700}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,5vw,58px);line-height:1.15;margin:12px 0 18px}h2{font-size:25px;line-height:1.35}h3{font-size:18px;margin-top:30px}.intro{max-width:750px;color:var(--muted)}.meta{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.pill{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:5px 13px;background:var(--paper)}section{scroll-margin-top:25px;border-top:1px solid var(--line);padding-top:35px;margin-top:40px}.te{color:#526a58;background:#eaf0e4;padding:14px 20px;border-left:3px solid #8fa870}.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px 25px;margin:15px 0}.card h3{margin:0 0 10px}.tip{background:#fff2d7;border-left:4px solid #c89137;padding:18px 22px;border-radius:4px}details{border-bottom:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--accent);padding-left:20px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}button{border:1px solid var(--line);border-radius:6px;padding:8px 16px;background:var(--paper);color:var(--ink);cursor:pointer}button.done{background:#dbe8b4}footer{font-size:13px;color:var(--muted);margin-top:40px}#mobile{display:none}#empty{display:none}li{margin:12px 0}.progress{font-size:13px;color:#c4d9c8;margin-top:22px}@media(max-width:850px){aside{position:relative;width:100%;padding:20px}main{margin:0;padding:25px 22px}nav{display:none}aside.open nav{display:block}aside input{margin:12px 0}#mobile{display:block;float:right;background:transparent;color:white;border-color:#789585}h1{font-size:38px}}@media print{aside,.actions,#print{display:none}main{margin:0;padding:0}body{background:white}details p{display:block}.card{break-inside:avoid}section{break-before:page}}
-</style></head><body><aside id="sidebar"><button id="mobile" aria-expanded="false" aria-controls="nav">Topics ☰</button><small>STUDY COMPANION</small><h2>APPSC<br>Aptitude notebook</h2><input id="search" type="search" aria-label="Search lessons" placeholder="Search a concept…"><nav id="nav" aria-label="Topic menu"></nav><p class="progress" id="progress"></p></aside><main><header><div class="eyebrow">Concept → Example → Practice</div><h1>Build understanding.<br>Calculate with confidence.</h1><p class="intro">Your aptitude lessons in one place. Follow the topic menu, learn the method, then try each question before opening its answer. English concepts, Telugu summaries and calculation shortcuts accompany every lesson.</p></header><p id="empty">No lessons match your search.</p><div id="lessons"></div><section id="next"><div class="eyebrow">Continue your preparation</div><h2>Next lesson: Number series and coding–decoding</h2><p>Planned next: differences, alternating sequences, squares and cubes, alphabet positions, and coding rules.</p><p>Study rhythm: revise mistakes → learn a concept → solve independently → practise with a timer → record errors. Progress marks are saved only in this browser.</p></section><footer>Learning notebook · No account needed · No analytics · New lessons are added through repository updates.</footer></main><script>
+</style></head><body><aside id="sidebar"><button id="mobile" aria-expanded="false" aria-controls="nav">Topics ☰</button><small>STUDY COMPANION</small><h2>APPSC<br>Aptitude notebook</h2><input id="search" type="search" aria-label="Search lessons" placeholder="Search a concept…"><nav id="nav" aria-label="Topic menu"></nav><p class="progress" id="progress"></p></aside><main><header><div class="eyebrow">Concept → Example → Practice</div><h1>Build understanding.<br>Calculate with confidence.</h1><p class="intro">Your aptitude lessons in one place. Follow the topic menu, learn the method, then try each question before opening its answer. English concepts, Telugu summaries and calculation shortcuts accompany every lesson.</p></header><p id="empty">No lessons match your search.</p><div id="lessons"></div><section id="next"><div class="eyebrow">Continue your preparation</div><h2>Next lesson: Blood relations</h2><p>Planned next: family trees, generations, relationship statements and coded relations.</p><p>Study rhythm: revise mistakes → learn a concept → solve independently → practise with a timer → record errors. Progress marks are saved only in this browser.</p></section><footer>Learning notebook · No account needed · No analytics · New lessons are added through repository updates.</footer></main><script>
 const topics=[
   {
     "title": "Number system",
@@ -1205,6 +1205,135 @@ const topics=[
       [
         "A is 24 and B 36. Ratio after 6 years?",
         "30:42=5:7. Difference remains 12."
+      ]
+    ]
+  },
+  {
+    "title": "Number series and coding–decoding",
+    "te": "సంఖ్యా శ్రేణులు మరియు అక్షర సంకేతాల నియమాలు",
+    "concepts": [
+      "Test simple consistent rules first: differences, ratios, powers, alternating subsequences, then repeated combinations of operations.",
+      "When first differences change, inspect their sequence or take second differences.",
+      "Some series use multiplication or multiplication followed by addition/subtraction; verify the operation across every transition.",
+      "Alternating series interleave two patterns. Separate odd and even positions before solving.",
+      "Square and cube recognition helps identify a term’s relationship to its position.",
+      "For letter codes, use alphabet positions A=1 to Z=26; apply the stated or consistently demonstrated shift, reversal, or replacement.",
+      "Opposite alphabet positions sum to 27: A↔Z, B↔Y and so on. Symbol meanings and codeword overlaps depend on the question’s stated rules.",
+      "A finite sequence can fit many invented rules. Prefer the simplest intended pattern consistent with all terms and answer options; one example alone may not determine a unique code."
+    ],
+    "explanations": [
+      [
+        "For 7,11,15,19, subtract adjacent terms: every difference is 4, so the usual next term is 23. Write the gaps rather than guessing from the last number. Start with a short checklist and avoid elaborate operations before testing basic ones.",
+        "మొదట పక్కపక్క సంఖ్యల తేడాలు చూడాలి. ఒకే నియమం అన్ని స్థానాలకూ సరిపోవాలి."
+      ],
+      [
+        "For 3,8,15,24, differences are 5,7,9. These grow by 2, so the next gap is 11 and next term is 35. For 2,5,10,17, gaps 3,5,7 suggest next gap 9, giving 26.",
+        "మొదటి తేడాలు సమానం కాకపోతే వాటి మధ్య తేడా చూడాలి. తరువాతి తేడాను అసలు చివరి సంఖ్యకు కలపాలి."
+      ],
+      [
+        "For 2,6,18,54, each term is three times the previous: next 162. For 2,5,11,23, each step is ×2+1: next 47. Expanding each step confirms both the multiplier and added amount.",
+        "గుణకం, తరువాత కలిపే సంఖ్య రెండింటినీ అన్ని దశల్లో పరీక్షించాలి. చివరి రెండు సంఖ్యలకు మాత్రమే సరిపోవడం చాలదు."
+      ],
+      [
+        "In 2,10,4,20,6,30, separate positions 1,3,5 → 2,4,6 and positions 2,4,6 → 10,20,30. The next term occupies position 7, so use the first sequence and answer 8.",
+        "బేసి స్థానాలు, సరి స్థానాలను వేరుగా రాయాలి. తరువాతి ఖాళీ ఏ వరుసకు చెందుతుందో గుర్తించాలి."
+      ],
+      [
+        "For 2,5,10,17,26, terms are 1²+1,2²+1,3²+1,4²+1,5²+1. Next 6²+1=37. For 1,8,27,64, the pattern is cubes 1³,2³,3³,4³, so next 125.",
+        "సంఖ్యలు వర్గాలు లేదా ఘనాలకు దగ్గరగా ఉన్నాయా చూడాలి. స్థాన సంఖ్యతో సంబంధం కనుగొనవచ్చు."
+      ],
+      [
+        "If CAT→DBU follows a +1 letter shift, C→D, A→B, T→U. Then DOG→EPH. If Z appears, a cyclic shift gives Z→A only when wraparound is specified or clearly intended. For reversal, TEAM→MAET gives ROAD→DAOR.",
+        "ప్రతి అక్షరానికి మార్పు ఏమిటో విడిగా గుర్తించాలి. అక్షరాల స్థానాల పట్టిక వాడితే తప్పులు తగ్గుతాయి."
+      ],
+      [
+        "Opposite alphabet coding maps CAT→XZG: 3→24,1→26,20→7. For code phrases, assuming each word has a fixed distinct code, 'red big ball'→'ka mi to' and 'big blue sky'→'mi na su' share only 'big' and 'mi', so big→mi. Other mappings remain unresolved.",
+        "సంకేత వాక్యాల్లో ఉమ్మడి పదం, ఉమ్మడి సంకేతం పోల్చాలి. ఇచ్చిన సమాచారం సరిపోకపోతే మిగిలిన పదాలకు ఊహించి సంకేతాలు ఇవ్వకూడదు."
+      ],
+      [
+        "A +1 shift is the usual intended rule for CAT→DBU, but arbitrary substitution rules could also fit one example. Exam options and additional examples help constrain the choice. For an odd term question, explain the one rule followed by the other terms.",
+        "ఒక చిన్న ఉదాహరణతో ప్రతి సందర్భంలోనూ ఒకే నియమం నిర్ధారణ కాదు. అన్ని ఉదాహరణలు, ఎంపికలు కలిపి చూడాలి."
+      ]
+    ],
+    "examples": [
+      [
+        "Find the next term: 3,8,15,24,?",
+        "Gaps 5,7,9. Next gap 11. Answer 35."
+      ],
+      [
+        "Find the next term: 2,5,11,23,?",
+        "Repeated ×2+1. Answer 47."
+      ],
+      [
+        "Find the next term: 2,10,4,20,6,30,?",
+        "Odd positions 2,4,6,8; even positions 10,20,30. Answer 8."
+      ],
+      [
+        "Identify the wrong term: 4,9,16,26,36.",
+        "Intended consecutive squares 2²,3²,4²,5²,6². Wrong term 26; replace with 25."
+      ],
+      [
+        "Under a +1 alphabet shift, CAT→DBU. Code DOG.",
+        "D→E, O→P, G→H, so EPH."
+      ],
+      [
+        "Under opposite-alphabet coding, code DOG.",
+        "D(4)→W(23), O(15)→L(12), G(7)→T(20). Answer WLT."
+      ],
+      [
+        "Fixed distinct word codes: 'red big ball'='ka mi to'; 'big blue sky'='mi na su'. Code for big?",
+        "Only shared word is big and only shared code is mi. Therefore big→mi. Red and ball cannot yet be distinguished."
+      ],
+      [
+        "If a★b=a²+b, find 3★4.",
+        "Follow the supplied definition: 3²+4=13."
+      ]
+    ],
+    "tip": "Useful alphabet anchors: A1, E5, J10, O15, T20, Z26. Opposite letter position =27−position. For increasing odd-number gaps, test nearby squares. Check parity of the blank’s position in alternating series. These are recognition aids; always verify the complete rule.",
+    "practice": [
+      [
+        "7,11,15,19,?",
+        "23: add 4."
+      ],
+      [
+        "2,5,10,17,?",
+        "26: gaps 3,5,7,9."
+      ],
+      [
+        "3,9,27,81,?",
+        "243: multiply by 3."
+      ],
+      [
+        "1,4,9,16,?",
+        "25: consecutive squares."
+      ],
+      [
+        "2,10,4,20,6,30,?",
+        "8: next odd-position term."
+      ],
+      [
+        "2,5,11,23,?",
+        "47: ×2+1."
+      ],
+      [
+        "Under +1 alphabet shift, code BOOK.",
+        "CPPL: B→C, O→P, O→P, K→L."
+      ],
+      [
+        "Under opposite-alphabet coding, code DOG.",
+        "WLT."
+      ],
+      [
+        "TEAM→MAET by reversal. Code ROAD.",
+        "DAOR."
+      ],
+      [
+        "Wrong term in 4,9,16,26,36?",
+        "26; intended value 25 under consecutive-square rule."
+      ],
+      [
+        "Fixed distinct word codes: 'red big ball'='ka mi to'; 'big blue sky'='mi na su'. Code big?",
+        "mi. Other individual mappings need more information."
       ]
     ]
   }
