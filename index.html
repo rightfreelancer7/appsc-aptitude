@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="APPSC aptitude study notes: concepts, Telugu explanations, worked examples, mental maths and practice."><title>APPSC Aptitude · Study Companion</title><style>
 :root{--bg:#f5f4ee;--paper:#fffefa;--ink:#20372f;--muted:#65756a;--accent:#216b52;--line:#dce1d7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 system-ui,sans-serif}a{color:var(--accent)}button,input{font:inherit}aside{position:fixed;inset:0 auto 0 0;width:290px;background:#183b30;color:#f5f7eb;padding:30px 22px;overflow:auto}aside h2{font-size:22px;line-height:1.3;margin:5px 0}aside small{color:#bdd3c3}aside input{width:100%;margin:24px 0 14px;background:#294b3f;color:white;border:1px solid #567265;border-radius:7px;padding:9px}aside input::placeholder{color:#c2d1c7}nav a{display:block;text-decoration:none;color:#d8e5d9;padding:9px 12px;margin:3px 0;border-radius:6px;font-size:14px}nav a.active,nav a:hover{background:#dbe8b4;color:#183b30}main{margin-left:290px;max-width:1300px;padding:40px 65px 80px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:700}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,5vw,58px);line-height:1.15;margin:12px 0 18px}h2{font-size:25px;line-height:1.35}h3{font-size:18px;margin-top:30px}.intro{max-width:750px;color:var(--muted)}.meta{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.pill{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:5px 13px;background:var(--paper)}section{scroll-margin-top:25px;border-top:1px solid var(--line);padding-top:35px;margin-top:40px}.te{color:#526a58;background:#eaf0e4;padding:14px 20px;border-left:3px solid #8fa870}.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px 25px;margin:15px 0}.card h3{margin:0 0 10px}.tip{background:#fff2d7;border-left:4px solid #c89137;padding:18px 22px;border-radius:4px}details{border-bottom:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--accent);padding-left:20px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}button{border:1px solid var(--line);border-radius:6px;padding:8px 16px;background:var(--paper);color:var(--ink);cursor:pointer}button.done{background:#dbe8b4}footer{font-size:13px;color:var(--muted);margin-top:40px}#mobile{display:none}#empty{display:none}li{margin:12px 0}.progress{font-size:13px;color:#c4d9c8;margin-top:22px}@media(max-width:850px){aside{position:relative;width:100%;padding:20px}main{margin:0;padding:25px 22px}nav{display:none}aside.open nav{display:block}aside input{margin:12px 0}#mobile{display:block;float:right;background:transparent;color:white;border-color:#789585}h1{font-size:38px}}@media print{aside,.actions,#print{display:none}main{margin:0;padding:0}body{background:white}details p{display:block}.card{break-inside:avoid}section{break-before:page}}
-</style></head><body><aside id="sidebar"><button id="mobile" aria-expanded="false" aria-controls="nav">Topics ☰</button><small>STUDY COMPANION</small><h2>APPSC<br>Aptitude notebook</h2><input id="search" type="search" aria-label="Search lessons" placeholder="Search a concept…"><nav id="nav" aria-label="Topic menu"></nav><p class="progress" id="progress"></p></aside><main><header><div class="eyebrow">Concept → Example → Practice</div><h1>Build understanding.<br>Calculate with confidence.</h1><p class="intro">Your aptitude lessons in one place. Follow the topic menu, learn the method, then try each question before opening its answer. English concepts, Telugu summaries and calculation shortcuts accompany every lesson.</p></header><p id="empty">No lessons match your search.</p><div id="lessons"></div><section id="next"><div class="eyebrow">Continue your preparation</div><h2>Next lesson: Blood relations</h2><p>Planned next: family trees, generations, relationship statements and coded relations.</p><p>Study rhythm: revise mistakes → learn a concept → solve independently → practise with a timer → record errors. Progress marks are saved only in this browser.</p></section><footer>Learning notebook · No account needed · No analytics · New lessons are added through repository updates.</footer></main><script>
+</style></head><body><aside id="sidebar"><button id="mobile" aria-expanded="false" aria-controls="nav">Topics ☰</button><small>STUDY COMPANION</small><h2>APPSC<br>Aptitude notebook</h2><input id="search" type="search" aria-label="Search lessons" placeholder="Search a concept…"><nav id="nav" aria-label="Topic menu"></nav><p class="progress" id="progress"></p></aside><main><header><div class="eyebrow">Concept → Example → Practice</div><h1>Build understanding.<br>Calculate with confidence.</h1><p class="intro">Your aptitude lessons in one place. Follow the topic menu, learn the method, then try each question before opening its answer. English concepts, Telugu summaries and calculation shortcuts accompany every lesson.</p></header><p id="empty">No lessons match your search.</p><div id="lessons"></div><section id="next"><div class="eyebrow">Continue your preparation</div><h2>Next lesson: Directions, ranking and ordering</h2><p>Planned next: direction changes, shortest distance, ranks from either end, and ordering people from given clues.</p><p>Study rhythm: revise mistakes → learn a concept → solve independently → practise with a timer → record errors. Progress marks are saved only in this browser.</p></section><footer>Learning notebook · No account needed · No analytics · New lessons are added through repository updates.</footer></main><script>
 const topics=[
   {
     "title": "Number system",
@@ -1287,6 +1287,10 @@ const topics=[
       [
         "If a★b=a²+b, find 3★4.",
         "Follow the supplied definition: 3²+4=13."
+      ],
+      [
+        "Can 1,2,4 have different next terms?",
+        "Yes. Doubling gives 8; adding successive integers (+1,+2,+3) gives 7. Both fit all three terms. More terms and answer options can constrain the intended rule but do not prove mathematical uniqueness. Prefer the simplest consistent rule supported by all terms. If equally simple rules produce different listed options, the item is ambiguous; flag it for review rather than spending excessive time."
       ]
     ],
     "tip": "Useful alphabet anchors: A1, E5, J10, O15, T20, Z26. Opposite letter position =27−position. For increasing odd-number gaps, test nearby squares. Check parity of the blank’s position in alternating series. These are recognition aids; always verify the complete rule.",
@@ -1334,6 +1338,109 @@ const topics=[
       [
         "Fixed distinct word codes: 'red big ball'='ka mi to'; 'big blue sky'='mi na su'. Code big?",
         "mi. Other individual mappings need more information."
+      ]
+    ]
+  },
+  {
+    "title": "Blood relations and family trees",
+    "te": "రక్త సంబంధాలు, కుటుంబ వృక్షాలు, తరాలు మరియు దృక్కోణం",
+    "concepts": [
+      "Read the direction: ‘How is A related to B?’ asks A’s relationship from B’s viewpoint.",
+      "Translate one relationship at a time and place people by generation; mark gender only when established.",
+      "A relationship chain must retain every step. An only son or only daughter limits sons or daughters, not all children.",
+      "Do not assume that two people with the same parent relation have a specified gender, or that a spouse is the biological parent unless the question establishes that relationship.",
+      "For coded relations, replace each symbol by its definition before tracing the chain; ordinary arithmetic precedence does not apply unless stated.",
+      "Choose ‘cannot be determined’ when the information leaves genuinely different relationships possible."
+    ],
+    "explanations": [
+      [
+        "A is B’s mother. Asked ‘A related to B?’ answer mother. Asked ‘B related to A?’ answer son or daughter; without B’s gender, say child. Reversing the direction changes the answer.",
+        "Aకు Bతో సంబంధం అడిగితే B దృష్టిలో A ఎవరో చెప్పాలి. ప్రశ్నను తిరగేస్తే సమాధానం కూడా మారుతుంది."
+      ],
+      [
+        "If A is B’s father and B is C’s mother, place A one generation above B and B one above C. A is C’s maternal grandfather. B is female and A male; C’s gender is unspecified.",
+        "ముందుగా తరాల స్థాయులు గుర్తించాలి. A తండ్రి కాబట్టి పురుషుడు; B తల్లి కాబట్టి స్త్రీ. C లింగం తెలియదు."
+      ],
+      [
+        "A woman says ‘He is the son of my mother’s only son.’ Her mother’s only son is her brother, because the speaker is a woman. His son is her nephew. ‘Only son’ permits daughters. If the speaker’s gender were missing, the only son might be the speaker or the speaker’s brother.",
+        "ఒక్కగానొక్క కొడుకు అంటే ఒక్క సంతానం అని కాదు. కుమార్తెలు ఉండవచ్చు. మాట్లాడుతున్న వ్యక్తి లింగం కూడా ఫలితాన్ని ప్రభావితం చేస్తుంది."
+      ],
+      [
+        "A and B are children of C. This shows they share a parent, but does not identify either child as brother or sister without gender information. Similarly, ‘A is married to B; B is C’s mother’ alone does not logically establish A as C’s biological father. Follow explicit family conventions if the question supplies them.",
+        "ఇచ్చిన సంబంధాన్ని మాత్రమే వాడాలి. పేర్లు చూసి లింగం ఊహించకూడదు; వివాహం ఉందని మాత్రమే జీవ సంబంధం నిర్ధారించకూడదు."
+      ],
+      [
+        "Define A+B: A is B’s father; A−B: A is B’s sister. For P+Q−R, first write P is Q’s father and Q is R’s sister. P is father of Q; R is Q’s sibling. To conclude P is R’s father requires a shared-father/full-sibling convention. A safer unambiguous chain: P+Q and Q+R directly shows P is R’s grandfather.",
+        "ప్రతి సంకేతాన్ని వాక్యంగా మార్చాలి. సంకేతాలను సాధారణ కూడిక, తీసివేతలా లెక్కించకూడదు. అవసరమైన కుటుంబ సమాచారం ఉందో చూడాలి."
+      ],
+      [
+        "If A is B’s child, A may be male or female. The evidence supports ‘child’, not uniquely ‘son’. If the options only offer son, daughter, nephew and cannot be determined, choose cannot be determined for the exact gender-specific relationship.",
+        "ఖచ్చితంగా తెలియని విషయాన్ని ఊహించి నిర్ణయించకూడదు. సమాచారం సరిపోకపోతే నిర్ణయించలేమని చెప్పాలి."
+      ]
+    ],
+    "examples": [
+      [
+        "A is B’s father; B is C’s mother. How is A related to C?",
+        "A → daughter B → child C. A is C’s maternal grandfather. C’s gender is not needed."
+      ],
+      [
+        "A is B’s sister; B is C’s father. How is A related to C?",
+        "A is the sister of C’s father, so A is C’s paternal aunt."
+      ],
+      [
+        "A woman points to a boy: ‘He is the son of my mother’s only son.’ Relation?",
+        "The woman’s mother’s only son is her brother. The boy is her nephew. From the boy’s viewpoint, the woman is his paternal aunt."
+      ],
+      [
+        "A man says, ‘She is the daughter of my only daughter.’ Relation?",
+        "His daughter’s daughter is his granddaughter; he is her maternal grandfather."
+      ],
+      [
+        "A is B’s child. Is A B’s son?",
+        "Cannot determine: A’s gender is not given. A could be a son or daughter."
+      ],
+      [
+        "Define A+B as A is B’s father. What does P+Q and Q+R establish?",
+        "P is father of Q; Q is father of R. P is R’s paternal grandfather."
+      ],
+      [
+        "A is B’s mother, C is A’s father, D is B’s son. How is C related to D?",
+        "C → daughter A → child B → son D. C is D’s great-grandfather. B’s gender is not needed."
+      ]
+    ],
+    "tip": "Use a small generation table: grandparents above parents, parents above children. Mark M/F/? next to names; mark only supported facts. Trace from the reference person to the requested person. English cousin does not specify gender; Telugu terms may distinguish maternal/paternal sides, so identify the connecting parent first.",
+    "practice": [
+      [
+        "A is B’s mother; B is C’s father. A related to C?",
+        "Paternal grandmother: father B’s mother."
+      ],
+      [
+        "P is Q’s brother; Q is R’s mother. P related to R?",
+        "Maternal uncle: mother Q’s brother."
+      ],
+      [
+        "R is S’s daughter; S is T’s son. R related to T?",
+        "Granddaughter. T’s gender is unspecified."
+      ],
+      [
+        "A man says: ‘The boy is the son of my only daughter.’ Boy related to man?",
+        "Grandson; the man is the boy’s maternal grandfather."
+      ],
+      [
+        "A is B’s father. B related to A?",
+        "Child; son/daughter cannot be determined without B’s gender."
+      ],
+      [
+        "A woman says: ‘The girl is my brother’s daughter.’ Girl related to woman?",
+        "Niece; the woman is the girl’s paternal aunt."
+      ],
+      [
+        "A+B means A is B’s mother. P+Q and Q+R. P related to R?",
+        "Maternal grandmother."
+      ],
+      [
+        "A is B’s mother; C is A’s father; D is B’s son. C related to D?",
+        "Great-grandfather."
       ]
     ]
   }
