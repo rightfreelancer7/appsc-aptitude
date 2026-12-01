@@ -1284,6 +1284,10 @@
       [
         "If a★b=a²+b, find 3★4.",
         "Follow the supplied definition: 3²+4=13."
+      ],
+      [
+        "Can 1,2,4 have different next terms?",
+        "Yes. Doubling gives 8; adding successive integers (+1,+2,+3) gives 7. Both fit all three terms. More terms and answer options can constrain the intended rule but do not prove mathematical uniqueness. Prefer the simplest consistent rule supported by all terms. If equally simple rules produce different listed options, the item is ambiguous; flag it for review rather than spending excessive time."
       ]
     ],
     "tip": "Useful alphabet anchors: A1, E5, J10, O15, T20, Z26. Opposite letter position =27−position. For increasing odd-number gaps, test nearby squares. Check parity of the blank’s position in alternating series. These are recognition aids; always verify the complete rule.",
@@ -1331,6 +1335,109 @@
       [
         "Fixed distinct word codes: 'red big ball'='ka mi to'; 'big blue sky'='mi na su'. Code big?",
         "mi. Other individual mappings need more information."
+      ]
+    ]
+  },
+  {
+    "title": "Blood relations and family trees",
+    "te": "రక్త సంబంధాలు, కుటుంబ వృక్షాలు, తరాలు మరియు దృక్కోణం",
+    "concepts": [
+      "Read the direction: ‘How is A related to B?’ asks A’s relationship from B’s viewpoint.",
+      "Translate one relationship at a time and place people by generation; mark gender only when established.",
+      "A relationship chain must retain every step. An only son or only daughter limits sons or daughters, not all children.",
+      "Do not assume that two people with the same parent relation have a specified gender, or that a spouse is the biological parent unless the question establishes that relationship.",
+      "For coded relations, replace each symbol by its definition before tracing the chain; ordinary arithmetic precedence does not apply unless stated.",
+      "Choose ‘cannot be determined’ when the information leaves genuinely different relationships possible."
+    ],
+    "explanations": [
+      [
+        "A is B’s mother. Asked ‘A related to B?’ answer mother. Asked ‘B related to A?’ answer son or daughter; without B’s gender, say child. Reversing the direction changes the answer.",
+        "Aకు Bతో సంబంధం అడిగితే B దృష్టిలో A ఎవరో చెప్పాలి. ప్రశ్నను తిరగేస్తే సమాధానం కూడా మారుతుంది."
+      ],
+      [
+        "If A is B’s father and B is C’s mother, place A one generation above B and B one above C. A is C’s maternal grandfather. B is female and A male; C’s gender is unspecified.",
+        "ముందుగా తరాల స్థాయులు గుర్తించాలి. A తండ్రి కాబట్టి పురుషుడు; B తల్లి కాబట్టి స్త్రీ. C లింగం తెలియదు."
+      ],
+      [
+        "A woman says ‘He is the son of my mother’s only son.’ Her mother’s only son is her brother, because the speaker is a woman. His son is her nephew. ‘Only son’ permits daughters. If the speaker’s gender were missing, the only son might be the speaker or the speaker’s brother.",
+        "ఒక్కగానొక్క కొడుకు అంటే ఒక్క సంతానం అని కాదు. కుమార్తెలు ఉండవచ్చు. మాట్లాడుతున్న వ్యక్తి లింగం కూడా ఫలితాన్ని ప్రభావితం చేస్తుంది."
+      ],
+      [
+        "A and B are children of C. This shows they share a parent, but does not identify either child as brother or sister without gender information. Similarly, ‘A is married to B; B is C’s mother’ alone does not logically establish A as C’s biological father. Follow explicit family conventions if the question supplies them.",
+        "ఇచ్చిన సంబంధాన్ని మాత్రమే వాడాలి. పేర్లు చూసి లింగం ఊహించకూడదు; వివాహం ఉందని మాత్రమే జీవ సంబంధం నిర్ధారించకూడదు."
+      ],
+      [
+        "Define A+B: A is B’s father; A−B: A is B’s sister. For P+Q−R, first write P is Q’s father and Q is R’s sister. P is father of Q; R is Q’s sibling. To conclude P is R’s father requires a shared-father/full-sibling convention. A safer unambiguous chain: P+Q and Q+R directly shows P is R’s grandfather.",
+        "ప్రతి సంకేతాన్ని వాక్యంగా మార్చాలి. సంకేతాలను సాధారణ కూడిక, తీసివేతలా లెక్కించకూడదు. అవసరమైన కుటుంబ సమాచారం ఉందో చూడాలి."
+      ],
+      [
+        "If A is B’s child, A may be male or female. The evidence supports ‘child’, not uniquely ‘son’. If the options only offer son, daughter, nephew and cannot be determined, choose cannot be determined for the exact gender-specific relationship.",
+        "ఖచ్చితంగా తెలియని విషయాన్ని ఊహించి నిర్ణయించకూడదు. సమాచారం సరిపోకపోతే నిర్ణయించలేమని చెప్పాలి."
+      ]
+    ],
+    "examples": [
+      [
+        "A is B’s father; B is C’s mother. How is A related to C?",
+        "A → daughter B → child C. A is C’s maternal grandfather. C’s gender is not needed."
+      ],
+      [
+        "A is B’s sister; B is C’s father. How is A related to C?",
+        "A is the sister of C’s father, so A is C’s paternal aunt."
+      ],
+      [
+        "A woman points to a boy: ‘He is the son of my mother’s only son.’ Relation?",
+        "The woman’s mother’s only son is her brother. The boy is her nephew. From the boy’s viewpoint, the woman is his paternal aunt."
+      ],
+      [
+        "A man says, ‘She is the daughter of my only daughter.’ Relation?",
+        "His daughter’s daughter is his granddaughter; he is her maternal grandfather."
+      ],
+      [
+        "A is B’s child. Is A B’s son?",
+        "Cannot determine: A’s gender is not given. A could be a son or daughter."
+      ],
+      [
+        "Define A+B as A is B’s father. What does P+Q and Q+R establish?",
+        "P is father of Q; Q is father of R. P is R’s paternal grandfather."
+      ],
+      [
+        "A is B’s mother, C is A’s father, D is B’s son. How is C related to D?",
+        "C → daughter A → child B → son D. C is D’s great-grandfather. B’s gender is not needed."
+      ]
+    ],
+    "tip": "Use a small generation table: grandparents above parents, parents above children. Mark M/F/? next to names; mark only supported facts. Trace from the reference person to the requested person. English cousin does not specify gender; Telugu terms may distinguish maternal/paternal sides, so identify the connecting parent first.",
+    "practice": [
+      [
+        "A is B’s mother; B is C’s father. A related to C?",
+        "Paternal grandmother: father B’s mother."
+      ],
+      [
+        "P is Q’s brother; Q is R’s mother. P related to R?",
+        "Maternal uncle: mother Q’s brother."
+      ],
+      [
+        "R is S’s daughter; S is T’s son. R related to T?",
+        "Granddaughter. T’s gender is unspecified."
+      ],
+      [
+        "A man says: ‘The boy is the son of my only daughter.’ Boy related to man?",
+        "Grandson; the man is the boy’s maternal grandfather."
+      ],
+      [
+        "A is B’s father. B related to A?",
+        "Child; son/daughter cannot be determined without B’s gender."
+      ],
+      [
+        "A woman says: ‘The girl is my brother’s daughter.’ Girl related to woman?",
+        "Niece; the woman is the girl’s paternal aunt."
+      ],
+      [
+        "A+B means A is B’s mother. P+Q and Q+R. P related to R?",
+        "Maternal grandmother."
+      ],
+      [
+        "A is B’s mother; C is A’s father; D is B’s son. C related to D?",
+        "Great-grandfather."
       ]
     ]
   }
